@@ -1,1 +1,1 @@
-Welcome to the dilps-tiresias wiki!
+* [Documentation](https://github.com/unil-lettres/dilps-tiresias/wiki/Documentation)
